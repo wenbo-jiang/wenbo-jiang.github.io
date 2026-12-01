@@ -69,6 +69,7 @@ News
 Selected publications
 ======
 2026
++ Jiachen Li, Hongyun Wang, Jinyu Xu, **Wenbo Jiang**, Yanchun Ma, Yongjian Liu, Qing Xie, Bolong Zheng. Progressive Prompt-Guided Cross-Modal Reasoning for Referring Image Segmentation, Pattern Recognition, 2026. <br>
 + Ji Guo, Rui Zhang, Guomin Lu, Aiguo Chen, Tianwei Zhang, Hongwei Li, **Wenbo Jiang***, VerifyPrompt: Towards Text-to-Image Models Verification Behind Black-Box APIs. IEEE TDSC, 2026. <br>
 + Yiyang Mu, Hongwei Li, Rui Zhang, **Wenbo Jiang**, Wenshu Fan. PromptTweak: Assessing the Trustworthiness of Text-to-Video Models in Autonomous Edge Intelligence. IEEE Transactions on Network Science and Engineering, 2026. <br>
 + yirui bai, qiyang song, qihang zhou, xin liu, **Wenbo Jiang**, haichao du, nan jiang, shaowen xu, xiaoqi jia. The Devil’s Whisper to Agents: Unveiling and Formalizing Training-Free Backdoor Attacks Across the MCP-Enabled Agent Execution Lifecycle, ACSAC 2027. <br>
