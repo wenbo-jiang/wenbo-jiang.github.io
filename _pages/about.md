@@ -29,6 +29,7 @@ Academic service
 
 News
 ======
++ 2026.12: Four papers accepted by AAAI 2027. <br> 
 + 2026.12: One paper accepted by Pattern Recognition. <br> 
 + 2026.12: Invited as a Program Committee for IEEE EuroS&P 2027.<br>
 + 2026.11: Special Session Chair for IJCNN 2027 (Security and Privacy Issues in Generative Models) https://ijcnn.org/2027/authors/special-sessions#session-security-and-privacy-issues-in-generative-models. <br>
