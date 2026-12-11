@@ -71,10 +71,10 @@ News
 Selected publications
 ======
 2027
-+ Jian Xiong, Wenbo Jiang, Zihan Wang, Rui Zhang, Wenshu Fan, Hongwei Li, Guowen Xu. InkShield: Writing Style Protection Against Unauthorized Handwriting Mimicry. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
-+ Xi Nie, Hongwei Li, Shenghao Wu, Wenshu Fan, Qiyang Song, Wenbo Jiang. EvoTrustRAG: Evolution-Aware Conflict Attribution and Evidence Handling for Reliable Retrieval-Augmented Generation. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
-+ Rui Zhang, Wenbo Jiang, Hongwei Li, Zihan Wang, Rui Zhang, Chaoshun Zuo, Jianfei Sun, Guowen Xu. Trigger the Straggler: Load Hijack on Mixture-of-Experts LLMs. The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
-+ Kunlan Xiang, Haomiao Yang, Jiayang Zhang, Wenbo Jiang. Beyond Native Success: Auditing Deployment-Interface Exposure of CLIP Backdoors. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
++ Jian Xiong, **Wenbo Jiang***, Zihan Wang, Rui Zhang, Wenshu Fan, Hongwei Li, Guowen Xu. InkShield: Writing Style Protection Against Unauthorized Handwriting Mimicry. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
++ Xi Nie, Hongwei Li, Shenghao Wu, Wenshu Fan, Qiyang Song, **Wenbo Jiang***. EvoTrustRAG: Evolution-Aware Conflict Attribution and Evidence Handling for Reliable Retrieval-Augmented Generation. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
++ Rui Zhang, **Wenbo Jiang**, Hongwei Li, Zihan Wang, Rui Zhang, Chaoshun Zuo, Jianfei Sun, Guowen Xu. Trigger the Straggler: Load Hijack on Mixture-of-Experts LLMs. The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
++ Kunlan Xiang, Haomiao Yang, Jiayang Zhang, **Wenbo Jiang**. Beyond Native Success: Auditing Deployment-Interface Exposure of CLIP Backdoors. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
 2026
 + Jiachen Li, Hongyun Wang, Jinyu Xu, **Wenbo Jiang**, Yanchun Ma, Yongjian Liu, Qing Xie, Bolong Zheng. Progressive Prompt-Guided Cross-Modal Reasoning for Referring Image Segmentation, Pattern Recognition, 2026. <br>
 + Ji Guo, Rui Zhang, Guomin Lu, Aiguo Chen, Tianwei Zhang, Hongwei Li, **Wenbo Jiang***, VerifyPrompt: Towards Text-to-Image Models Verification Behind Black-Box APIs. IEEE TDSC, 2026. <br>
