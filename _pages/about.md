@@ -26,8 +26,7 @@ A special issue of Journal of Imaging (Robust and Reliable Semantic Segmentation
 + Special Session Chair: IJCNN 2027 (Security and Privacy Issues in Generative Models) https://ijcnn.org/2027/authors/special-sessions#session-security-and-privacy-issues-in-generative-models.<br>
 + Workshop Chair: DLNN 2025、IEEE ICAIM 2026、MICCIS 2026、IEEE PRMVAI 2026, etc.<br>
 + Session Chair: ICC 2019.<br>
-+ Program Committee for conference: NDSS, USENIX Security, ICML, CVPR, KDD, AAAI, NeurIPS, ICCV, CLOM, ICLR, PETS, CIKM, ICDM, Sensys, etc.<br>
-+ Reviewer for journals: IEEE TIFS, IEEE TDSC, IEEE TCSVT, IEEE IoTJ, IEEE TNNLS, IEEE TAI, IEEE TVT, IEEE TCCN、ACM TOIT(Distinguished reviewer of TIOT), Pattern recognition, Neurocomputing, Neural networks, KBS, ESWA, EAAI, etc.<br>
++ Program Committee for conference: NDSS, USENIX Security, IEEE EuroS&P, Sensys, etc.<br>
 
 News
 ======
