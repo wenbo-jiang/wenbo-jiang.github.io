@@ -30,6 +30,7 @@ A special issue of Journal of Imaging (Robust and Reliable Semantic Segmentation
 
 News
 ======
++ 2026.12: Invited as an Area Chair for ACM MM 2027.<br> 
 + 2026.12: Four papers accepted by AAAI 2027. <br> 
 + 2026.12: One paper accepted by Pattern Recognition. <br> 
 + 2026.12: Invited as a Program Committee for IEEE EuroS&P 2027.<br>
