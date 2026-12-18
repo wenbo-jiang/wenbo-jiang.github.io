@@ -11,12 +11,6 @@ I am currently an Associate Professor in the School of Computer Science and Engi
 
 Email: wenbo_jiang@uestc.edu.cn
 
-Education
-======
-2013-2023: Bachelor and PhD degree in Cyber Security, University of Electronic Science and Technology of China (supervised by Prof. Hongwei Li).<br>
-2021-2022: Visiting PhD in Cyber Security Lab, Nanyang Technological University (supervised by Prof. Tianwei Zhang).<br>
-
-
 Academic service
 ======
 + Area Chair: ICML, ICLR, NeurIPS, IJCNN, IJCAI, ICASSP, BMVC, IEEE MLSP, etc.<br>
