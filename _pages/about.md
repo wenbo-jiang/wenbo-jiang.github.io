@@ -13,7 +13,7 @@ Email: wenbo_jiang@uestc.edu.cn
 
 Academic service
 ======
-+ Area Chair: ICML, ICLR, NeurIPS, IJCNN, IJCAI, ICASSP, BMVC, IEEE MLSP, etc.<br>
++ Area Chair: ACM MM, ICML, ICLR, NeurIPS, IJCNN, IJCAI, ICASSP, BMVC, IEEE MLSP, etc.<br>
 + Guest editor: A special issue of Electronics (Security and Privacy for AI) (https://www.mdpi.com/journal/electronics/special_issues/F996X09SVU). <br>
 A special issue of Journal of Imaging (Robust and Reliable Semantic Segmentation for Trustworthy Visual Perception) https://www.mdpi.com/journal/jimaging/special_issues/05RDRVEOK8. <br>
 + Conference Program Chairs: CSICM 2027. <br>
