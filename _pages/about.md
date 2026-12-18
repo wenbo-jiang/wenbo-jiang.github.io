@@ -11,17 +11,6 @@ I am currently an Associate Professor in the School of Computer Science and Engi
 
 Email: wenbo_jiang@uestc.edu.cn
 
-Academic service
-======
-+ Area Chair: ACM MM, ICML, ICLR, NeurIPS, IJCNN, IJCAI, ICASSP, BMVC, IEEE MLSP, etc.<br>
-+ Guest editor: A special issue of Electronics (Security and Privacy for AI) (https://www.mdpi.com/journal/electronics/special_issues/F996X09SVU). <br>
-A special issue of Journal of Imaging (Robust and Reliable Semantic Segmentation for Trustworthy Visual Perception) https://www.mdpi.com/journal/jimaging/special_issues/05RDRVEOK8. <br>
-+ Conference Program Chairs: CSICM 2027. <br>
-+ Special Session Chair: IJCNN 2027 (Security and Privacy Issues in Generative Models) https://ijcnn.org/2027/authors/special-sessions#session-security-and-privacy-issues-in-generative-models.<br>
-+ Workshop Chair: DLNN 2025、IEEE ICAIM 2026、MICCIS 2026、IEEE PRMVAI 2026, etc.<br>
-+ Session Chair: ICC 2019.<br>
-+ Program Committee for conference: NDSS, USENIX Security, IEEE EuroS&P, Sensys, etc.<br>
-
 News
 ======
 + 2026.12: Invited as an Area Chair for ACM MM 2027.<br> 
@@ -61,6 +50,17 @@ News
 + 2025.05: Invited as an Area Chair for BMVC 2025.<br>
 + 2025.05: Two paper accepted by ICML 2025. <br>
 + 2025.03: One paper accepted by CCS 2025.<br>
+
+Academic service
+======
++ Area Chair: ACM MM, ICML, ICLR, NeurIPS, IJCNN, IJCAI, ICASSP, BMVC, IEEE MLSP, etc.<br>
++ Guest editor: A special issue of Electronics (Security and Privacy for AI) (https://www.mdpi.com/journal/electronics/special_issues/F996X09SVU). <br>
+A special issue of Journal of Imaging (Robust and Reliable Semantic Segmentation for Trustworthy Visual Perception) https://www.mdpi.com/journal/jimaging/special_issues/05RDRVEOK8. <br>
++ Conference Program Chairs: CSICM 2027. <br>
++ Special Session Chair: IJCNN 2027 (Security and Privacy Issues in Generative Models) https://ijcnn.org/2027/authors/special-sessions#session-security-and-privacy-issues-in-generative-models.<br>
++ Workshop Chair: DLNN 2025、IEEE ICAIM 2026、MICCIS 2026、IEEE PRMVAI 2026, etc.<br>
++ Session Chair: ICC 2019.<br>
++ Program Committee for conference: NDSS, USENIX Security, IEEE EuroS&P, Sensys, etc.<br>
 
 Selected publications
 ======
