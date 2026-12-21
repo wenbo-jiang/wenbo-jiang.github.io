@@ -67,6 +67,9 @@ A special issue of Journal of Imaging (Robust and Reliable Semantic Segmentation
 Selected publications
 ======
 2027
++ Zhijing Wang, Minjian Sun, **Wenbo Jiang**, Yi Luo, Aiguo Chen. LAST: Stabilizing Test-Time Adaptation via Logit Standardization. The Fifteenth International Conference on Learning Representations (ICLR), 2027. <br>
++ Ying Yang, Tianyi Si, Hangcheng Liu, **Wenbo Jiang**, Zhixiong Nan, Tao Xiang. Quality Hijacking: Semantic-Aware Typographic Attacks on Image Quality Assessment. The Fifteenth International Conference on Learning Representations (ICLR), 2027. <br>
++ Shihao Zhang, Huawei Tian, Mingxuan Li, **Wenbo Jiang**, Li Jingwei. Not All Recovered Symbols Are Equal: Reliability-Aware Watermark Verification for Autoregressively Generated Images. The Fifteenth International Conference on Learning Representations (ICLR), 2027. <br>
 + Jian Xiong, **Wenbo Jiang***, Zihan Wang, Rui Zhang, Wenshu Fan, Hongwei Li, Guowen Xu. InkShield: Writing Style Protection Against Unauthorized Handwriting Mimicry. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
 + Xi Nie, Hongwei Li, Shenghao Wu, Wenshu Fan, Qiyang Song, **Wenbo Jiang***. EvoTrustRAG: Evolution-Aware Conflict Attribution and Evidence Handling for Reliable Retrieval-Augmented Generation. The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
 + Rui Zhang, **Wenbo Jiang**, Hongwei Li, Zihan Wang, Rui Zhang, Chaoshun Zuo, Jianfei Sun, Guowen Xu. Trigger the Straggler: Load Hijack on Mixture-of-Experts LLMs. The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2027. <br>
