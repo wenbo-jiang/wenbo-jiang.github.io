@@ -13,7 +13,7 @@ Email: wenbo_jiang@uestc.edu.cn
 
 News
 ======
-+ 2026.12: Special Session Chair for ICME 2027 ([https://ai4c-conf.com/ICME27-SS-A14C/](https://ai4c-conf.com/ICME27-SS-AI4C/)). <br>
++ 2026.12: Special Session Chair for ICME 2027 ([https://ai4c-conf.com/ICME27-SS-AI4C/](https://ai4c-conf.com/ICME27-SS-AI4C/)). <br>
 + 2026.12: Invited as an Area Chair for ACM MM 2027.<br> 
 + 2026.12: Four papers accepted by AAAI 2027. <br> 
 + 2026.12: One paper accepted by Pattern Recognition. <br> 
